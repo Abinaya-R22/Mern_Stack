@@ -1,0 +1,16 @@
+<script>
+// Task-3 Practice Variable Shadowing
+
+let marks=80;
+const showMarks=()=>{
+    let marks=95;
+    console.log(marks);
+}
+showMarks();
+console.log(marks);
+
+// The marks inside the function is a separate local variable. It hides (shadows) 
+// the outer marks, so changing or using it does not affect the outer variable.
+
+
+</script>

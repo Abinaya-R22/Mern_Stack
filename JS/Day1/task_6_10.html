@@ -1,0 +1,118 @@
+<script>
+// Task-6 Build a Counter Using Closure
+
+const createCounter = () => {
+   let count = 10;
+  return () => {
+       count++;
+       console.log(count);
+       
+    }
+
+}
+const firstCounter = createCounter();
+const secondCounter = createCounter();
+firstCounter();
+firstCounter();
+secondCounter();
+firstCounter();
+//  Interview follow-up: Why does secondCounter() start at 11?
+// Each call to createCounter() creates a new count variable,so secondCounter() starts fresh
+//  from 10 and prints 11 on its first call.
+
+
+
+// Task-7 Practice += and Increment Operators
+
+let total = 100;
+total += 50;
+console.log(total);
+console.log(total++);
+console.log(total);
+console.log(++total);
+// total++ (Post-increment)- Uses the current value first, then increases it.
+// ++total (Pre-increment)-Increases the value first, then uses it.
+// x++ → Print first, increment later.
+// ++x → Increment first, print later
+
+
+// Task-8 Check Type Coercion with +
+ let result = true + 10;
+ console.log(result);
+ console.log(typeof result);
+ result += "Ten";
+ console.log(result);
+ console.log(typeof result);
+
+// Task-9 Compare == and ===
+
+let enteredPin = "1234";
+let savedPin = 1234;
+console.log(enteredPin == savedPin);
+console.log(enteredPin === savedPin);
+console.log(Number(enteredPin) === savedPin);
+
+// Interview follow-up: Which comparison automatically converts the value?
+// == (Loose Equality) Automatically converts the value
+// == → Checks value only (type conversion allowed)
+// === → Checks value + type (no type conversion)
+
+// Task-10 Check Falsy Values and null
+
+let value=null;
+if (!value) {
+    console.log("Falsy");
+}
+else {
+    console.log("Truthy");
+}
+
+let valueOne=0;
+if (!valueOne) {
+    console.log("Falsy");
+}
+else {
+    console.log("Truthy");
+}
+
+let valueTwo="";
+if (!valueTwo) {
+    console.log("Falsy");
+}
+else {
+    console.log("Truthy");
+}
+
+let valueThree="JavaScript";
+if (!valueThree) {
+    console.log("Falsy");
+}
+else {
+    console.log("Truthy");
+}
+
+let valueFour = null;
+
+if (valueFour === null) {
+    console.log("NULL VALUE");
+}
+
+let valueFive = 0;
+
+if (valueFive === null) {
+    console.log("NULL VALUE");
+}
+
+let valueSix = "";
+
+if (valueSix === null) {
+    console.log("NULL VALUE");
+}
+
+let valueSeven = "JavaScript";
+
+if (valueSeven === null) {
+    console.log("NULL VALUE");
+}
+
+</script>
