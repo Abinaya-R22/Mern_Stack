@@ -1,0 +1,78 @@
+<script>
+// 1. Count positive numbers, negative numbers, and zeros separately.
+
+const num=[5, -2, 0, 8, -4, 0]
+let positive=0;
+let negative=0;
+let zero=0;
+for(let a=0; a<num.length; a++){
+    if(num[a]>0){
+        positive++;
+    }
+    else if(num[a]<0){
+        negative++;
+    }
+    else{
+        zero++;
+    }
+}
+console.log("Positive:", positive);
+console.log("Negative:", negative);
+console.log("Zeros:", zero);
+
+	
+// 2.Copy only the odd numbers into a new array.
+
+const arr=[10, 15, 20, 25, 30, 35]
+let newarr=[]
+for(let i=0; i<arr.length; i++){
+if(arr[i]%2===1){
+newarr[newarr.length]=arr[i]}
+}
+console.log(newarr); 
+
+
+// 3. Find the last index of the target. Give -1 if it’s missing.
+
+const array=[10, 20, 30, 20, 40]
+const target=20
+let lastIndex=-1
+for(let i=0; i<array.length; i++){
+    if(array[i]===target){
+        lastIndex=i
+    }
+}
+console.log(lastIndex);
+
+//4. Copy the elements into a new array in reverse order.
+
+const arr3=[10, 20, 30, 40]
+let arrnew=[]
+for(let i=arr3.length-1; i>=0; i--){
+arrnew[arrnew.length]=arr3[i]
+}
+console.log(arrnew);
+
+// 5.Find the second smallest distinct number. Count duplicate values once.
+
+
+const arr4=[8, 3, 1, 1, 2, 5]
+let smallest=Infinity;
+let secondSmallest=Infinity;
+for(let i=0; i<arr4.length; i++){
+    if(arr4[i]<smallest){
+        secondSmallest=smallest;
+        smallest=arr4[i];
+    }
+    else if(arr4[i]>smallest && arr4[i]<secondSmallest){
+        secondSmallest=arr4[i];
+    }
+}
+console.log("Second smallest:", secondSmallest);
+
+
+
+
+
+
+</script>

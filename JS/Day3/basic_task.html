@@ -1,0 +1,48 @@
+<script>
+// 5 Basic JavaScript Array Tasks
+
+// 1. Print each element on a new line.
+const arr = [10,20,30]
+for (let a=0; a<arr.length; a++){
+    console.log(arr[a]);
+}
+
+// 2.Find the sum of all elements.
+
+const arr2=[5,10,15]
+ let sum=0;
+for (let a=0; a<arr2.length; a++){
+   
+    sum+=arr2[a];
+}
+console.log(sum);
+
+// 3. Print only the even numbers
+const arr3=[1, 2, 3, 4, 5, 6]
+for (let a=0; a<arr3.length; a++){
+    if (arr3[a] % 2 === 0) {
+        console.log(arr3[a]);
+    }
+}
+
+// 4.Count how many numbers are greater than 10.
+
+const arr4=[5, 12, 8, 20, 10]
+let count = 0;
+for (let a=0; a<arr4.length; a++){
+    if (arr4[a] > 10) {
+        count++;
+    }
+}
+console.log(count);
+
+// 5.Double each value in the array.
+const arr5=[ 2, 4, 6]
+for (let a=0; a<arr5.length; a++){
+    arr5[a] *= 2;
+}
+console.log(arr5);
+
+
+
+</script>
