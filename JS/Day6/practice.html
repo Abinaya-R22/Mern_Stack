@@ -1,0 +1,89 @@
+<script>
+    // increment closure
+const add=()=>{
+let a=50;
+const adding=()=>{
+a++
+console.log(a);
+
+}
+
+return adding
+
+}
+
+const sum=add()
+sum()
+sum()
+sum()
+
+
+const createAccount = ()=>{
+let balance = 100
+
+const deposit =(amount)=>{
+
+    balance+=amount
+    return balance
+}
+
+const withdraw = (amount)=>{
+
+if(amount>=balance){
+    return "No balance that much"
+}
+
+balance -=amount
+return balance
+
+
+}
+
+const balancedata = ()=>{
+ return balance
+}
+return(deposit,withdraw,balancedata)
+}
+
+const showingdatas = createAccount()
+
+console.log(showingdatas.deposit(3000));
+console.log(showingdatas.withdraw(12000));
+console.log(showingdatas.balancedata());
+
+
+
+const datasGet = async()=>{
+ try{
+ const res = await fetch("")
+ const changeDatas=await res.json()
+ console.log(changeDatas.product);
+ 
+ } catch (error){
+    console.log(error);
+    
+ }
+
+}
+
+
+const datasGet = async()=>{
+ try{
+ const res = await fetch("")
+ const changeDatas=await res.json()
+ const getkey= object.keys(changeDatas).find((e)=>Array.isArray(changeDatas[e]))
+ console.log(getkey);
+ 
+ console.log(changeDatas.product);
+ 
+ } catch (error){
+    console.log(error);
+    
+ }
+
+}
+
+
+
+
+</script>

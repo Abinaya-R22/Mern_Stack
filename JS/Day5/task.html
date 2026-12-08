@@ -1,0 +1,81 @@
+<script>
+// 1.forEach() — Print multiples of 3. Use [3, 5, 9, 10, 12, 14]. Expected console output 3, 9, 12.
+const numbers = [3, 5, 9, 10, 12, 14];
+let single=""
+numbers.forEach((e,i)=>{
+if(e%3===0){
+    
+single+=e
+
+if(e<12){
+single+= ","
+}
+
+
+}
+
+})
+console.log(single);
+
+// 2.map() — Extract course names. Use objarr to produce ["react", "JS", "Node", "HTML", "CSS"].
+
+const objarr = [
+    { name: "Abi", course: "react" },
+    { name: "Aishu", course: "JS" },
+    { name: "Sanjai", course: "Node" },
+    { name: "Kani", course: "HTML" },
+    { name: "Priya", course: "CSS" }
+];
+
+const datas = objarr.map((e,i)=>{
+   
+    return e.course;
+     
+})
+
+console.log(datas);
+
+//3. find() — Find the first course priced above ₹30,000. Return the full course object. Expected { name: "Node", price: 36000 }
+
+const arrobj = [
+    { name: "React", price: 25000 },
+    { name: "JS", price: 18000 },
+    { name: "Node", price: 36000 },
+    { name: "HTML", price: 15000 },
+    { name: "CSS", price: 40000 }
+];
+
+const findingprice=arrobj.find((e)=>e.price>30000)
+console.log(findingprice);
+
+//4.filter() — Find all courses priced at ₹7,000 or less. Return their full objects. Expected courses react, JS, and CSS
+
+const courses = [
+    { name: "react", price: 5000 },
+    { name: "JS", price: 7000 },
+    { name: "Node", price: 36000 },
+    { name: "HTML", price: 14000 },
+    { name: "CSS", price: 6000 }
+];
+
+const filtering=courses.filter((e)=>e.price<=7000);
+console.log(filtering);
+
+
+// 5.reduce() — Calculate the total and average course price. Use reduce() for the total, then divide by the number of courses. Expected total ₹90,000 and average ₹18,000.
+
+const arrayobj= [
+    { name: "React", price: 10000 },
+    { name: "JS", price: 15000 },
+    { name: "Node", price: 25000 },
+    { name: "HTML", price: 18000 },
+    { name: "CSS", price: 22000 }
+];
+
+const total=arrayobj.reduce((a,c)=>a+c.price,0)
+console.log("Total =",total);
+const average= total/arrayobj.length;
+console.log("Avg = ",average);
+
+
+</script>

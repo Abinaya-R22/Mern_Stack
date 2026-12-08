@@ -1,0 +1,38 @@
+<script>
+// 2. Shopping Cart Bill
+// Use: filter(), map(), and reduce()
+// Keep products with a quantity greater than zero.
+// Create a new array containing each selected product’s name and subtotal. Calculate the subtotal using price * quantity.
+// Calculate the final bill from the subtotals.
+// Expected: Keyboard subtotal ₹1,600, Headset subtotal ₹1,200, and final bill ₹2,800.
+
+
+
+
+ const cart = [
+    { name: "Keyboard", price: 800, quantity: 2 },
+    { name: "Mouse", price: 500, quantity: 0 },
+    { name: "Headset", price: 1200, quantity: 1 }
+];
+// filter()
+const filtering=cart.filter((e,i)=>e.quantity>0);
+console.log(filtering);
+
+//map
+const datas=cart.map((e,i)=>{
+return {
+    name:e.name,
+    subtotal:e.price * e.quantity
+} 
+
+})
+console.log(datas);
+
+//reduce
+
+const reduction=datas.reduce((a,c)=>a+c.subtotal,0)
+console.log(`Final bill ${reduction}`);
+
+
+
+</script>
