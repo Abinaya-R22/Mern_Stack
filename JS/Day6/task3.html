@@ -1,0 +1,36 @@
+<script>
+    // Task 3 – Odd or Even (Promise)
+// Create a Promise that accepts a number through a function.
+// If the number is even, use resolve().
+// If the number is odd, use reject().
+// Handle the result using .then() and .catch().
+// Expected Output
+// Input: 10
+// Even Number
+// Input: 7
+// Odd Number
+
+const checkNum=(num)=>{
+const promise=new Promise((resolve,reject)=>{
+
+  if(num%2===0){
+    resolve("Even Number")
+  }
+  else{
+reject("Odd Number")
+  }
+})
+  promise.then((data)=>{
+    console.log(data);
+    
+  })
+   .catch((error)=>{
+    console.log(error);
+    
+  })
+
+}
+checkNum(10)
+checkNum(7)
+
+</script>

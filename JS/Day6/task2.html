@@ -1,0 +1,25 @@
+<script>
+ // Task 2 – Counter (Closure)
+// Create an outer function with a count variable initialized to 0.
+// Return an inner function.
+// Increase the count by 1 whenever the inner function is called.
+
+const outer=()=>{
+let count=0;
+const inner=()=>{
+count++
+console.log(count);
+
+}
+return inner
+
+
+}
+const counter=outer()
+counter()
+counter()
+counter()
+counter()
+counter()
+   
+</script>

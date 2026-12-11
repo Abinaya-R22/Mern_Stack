@@ -1,0 +1,30 @@
+<script>
+ // Task 5 – Fetch User Details (Fetch API)
+// API: https://jsonplaceholder.typicode.com/users
+// Fetch user details using async/await.
+// Display the name, email and city of each user.
+// Use forEach() or map().
+// Handle errors using try/catch.
+// Expected Output
+// Name  : Leanne Graham
+// Email : Sincere@april.biz
+// City  : Gwenborough
+
+const fetchDatas=async()=>{
+try{
+        const res = await fetch("https://jsonplaceholder.typicode.com/users")
+        const change=await res.json()
+        console.log(change);
+        
+    }
+catch(error)
+{
+    console.log(error);
+    
+}
+}
+    fetchDatas()
+
+
+
+</script>

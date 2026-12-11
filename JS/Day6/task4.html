@@ -1,0 +1,30 @@
+<script>
+// Task 4 – Delayed Message (Async/Await)
+// Create a Promise using setTimeout().
+// Wait for 3 seconds.
+// Use async and await to display the message.
+// Expected Output
+// Loading...
+// Data Received Successfully
+// Process Completed
+
+const myPromise=new Promise((resolve,reject)=>{
+  setTimeout(()=>{
+   resolve("Data Received Successfully");
+   
+  },3000)
+  })
+const output= async()=>{
+  console.log("Loading...");
+  
+ const result=await myPromise
+ console.log(result);
+ console.log("Process Completed");
+ 
+  
+}
+output()
+
+
+
+</script>
