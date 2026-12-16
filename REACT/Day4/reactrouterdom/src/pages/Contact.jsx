@@ -3,6 +3,7 @@ import React from 'react'
 const Contact = () => {
   return (
     <>
+    
      <section className="p-10">
   <div className="bg-cyan-400 p-10 flex justify-center items-center">
 
@@ -31,13 +32,16 @@ const Contact = () => {
       <button className="bg-yellow-700 rounded-lg p-2 mt-3">
         Register
       </button>
-
+  
+      
+      
     </form>
+
 
   </div>
 </section>
     </>
-  );
-};
+  )
+}
 
 export default Contact

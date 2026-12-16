@@ -9,6 +9,8 @@ const Home = () => {
             <h2 className="bg-fuchsia-900 text-white p-2 w-30 text-center">Home page</h2>
 
         </div>
+        
+      
       </section>
       </>
   )

@@ -25,10 +25,10 @@ const Login = () => {
         <label>Enter the Email</label>
         <input type="email" className="p-2 rounded border w-52" />
       </div>
-
-      <button className="bg-blue-700 rounded-lg p-2 mt-3">
+         <button className="bg-blue-700 w-30 mx-30 rounded-lg p-2 mt-3">
         Register
       </button>
+      
 
     </form>
 
