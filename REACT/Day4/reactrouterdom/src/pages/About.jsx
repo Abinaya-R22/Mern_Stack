@@ -1,0 +1,20 @@
+import React from 'react'
+
+const About = () => {
+  return (
+    <>
+    
+    <section className="p-10">
+        <div className="p-2 flex justify-center items-center bg-fuchsia-600 h-100">
+
+            <h2 className="bg-amber-300 p-2 w-30 text-center">This is about students </h2>
+
+        </div>
+      </section>
+    
+    
+    </>
+  )
+}
+
+export default About
