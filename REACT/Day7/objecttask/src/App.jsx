@@ -1,4 +1,3 @@
-import React from 'react'
 import Task4 from './component/Task4'
 import Task5 from './component/Task5'
 
